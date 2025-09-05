@@ -2,11 +2,16 @@
 int main() {
     int soma = 0;
     int numero;
-    for(int i = 0; i < 10 ; i++) {
+    int quantidade;
+    
+    printf("Quantidade de numeros: ");
+    scanf("%d", &quantidade);
+
+    for(int i = 0; i < quantidade ; i++) {
         printf("Digite um numero: ");
         scanf("%d", &numero);
         soma += numero;
     }
-    printf("A soma dos numeros digitados é: %d\n", soma);
+    printf("A soma dos numeros digitados eh: %d\n", soma);
     return 0;
 }
