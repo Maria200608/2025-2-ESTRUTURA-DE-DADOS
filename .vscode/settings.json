@@ -1,6 +1,7 @@
 {
     "files.associations": {
         "EXE01.C": "cpp",
-        "EXE02.C": "cpp"
+        "EXE02.C": "cpp",
+        "EXE03.C": "cpp"
     }
 }
